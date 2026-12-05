@@ -11,7 +11,7 @@ This repository contains the Week 1 Excel data cleaning, statistical analysis, P
 - **Conditional Formatting:** Highlighted the **Top 10** sales entries.
 - **Visualization:** Created a bar chart showing category-wise revenue.
 
-### 2. Week 1 Project — Sales Performance Dashboard (`global_superstore_2016.xlsx`)
+### 2. Week 1 Project — Sales Performance Dashboard (`Week1_Sales_Dashboard.xlsx`)
 - **Source Data (`Orders`):** Working dataset used to power the Pivot Tables and visuals.
 - **Pivot Tables (`Pivots`):**
   - **Sales by Category:** *Furniture*, *Office Supplies*, and *Technology*
